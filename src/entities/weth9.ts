@@ -14,5 +14,7 @@ export const WETH9: { [chainId: number]: Token } = {
   [69]: new Token(69, '0x4200000000000000000000000000000000000006', 18, 'WETH', 'Wrapped Ether'),
 
   [42161]: new Token(42161, '0x82aF49447D8a07e3bd95BD0d56f35241523fBab1', 18, 'WETH', 'Wrapped Ether'),
-  [421611]: new Token(421611, '0xB47e6A5f8b33b3F17603C83a0535A9dcD7E32681', 18, 'WETH', 'Wrapped Ether')
+  [421611]: new Token(421611, '0xB47e6A5f8b33b3F17603C83a0535A9dcD7E32681', 18, 'WETH', 'Wrapped Ether'),
+  [10081]: new Token(10081, '0x8B85219c0767Ce4FA5ae5944d71aB4a3De27090d', 18, 'WJOCT', 'Wrapped JOCT'),
+  [81]: new Token(81, '0x03527b82f384184097295fc60be0B59B8FE06E00', 18, 'WJOC', 'Wrapped JOC'),
 }

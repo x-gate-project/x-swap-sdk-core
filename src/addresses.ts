@@ -33,9 +33,17 @@ export const UNI_ADDRESSES: AddressMap = constructSameAddressMap('0x1f9840a85d5a
 export const UNISWAP_NFT_AIRDROP_CLAIM_ADDRESS = '0x8B799381ac40b838BBA4131ffB26197C432AFe78'
 
 export const V2_FACTORY_ADDRESS = '0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f'
-export const V2_FACTORY_ADDRESSES: AddressMap = constructSameAddressMap(V2_FACTORY_ADDRESS)
+export const V2_FACTORY_ADDRESSES: AddressMap = {
+  ...constructSameAddressMap(V2_FACTORY_ADDRESS),
+  [ChainId.JOC_TESTNET]: '0x43bFE3948b41B045261E5A697bbfad00d8328130',
+  [ChainId.JOC_MAINNET]: '0x936e3Dc5F46a0fE1BdE6dB255e97B88fB675fEC2'
+}
 export const V2_ROUTER_ADDRESS = '0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D'
-export const V2_ROUTER_ADDRESSES: AddressMap = constructSameAddressMap(V2_ROUTER_ADDRESS)
+export const V2_ROUTER_ADDRESSES: AddressMap = {
+  ...constructSameAddressMap(V2_ROUTER_ADDRESS),
+  [ChainId.JOC_TESTNET]: '0x1b84c21f79430d14B8c83f65a4F79E77fce6804E',
+  [ChainId.JOC_MAINNET]: '0x08D6AF48277f6C69709959F3f0034b4deD7b29Fd'
+}
 
 // Networks that share most of the same addresses i.e. Mainnet, Goerli, Optimism, Arbitrum, Polygon
 const DEFAULT_ADDRESSES: ChainAddresses = {
@@ -145,6 +153,28 @@ const BASE_GOERLI_ADDRESSES: ChainAddresses = {
   swapRouter02Address: '0x8357227D4eDc78991Db6FDB9bD6ADE250536dE1d'
 }
 
+// JOC testnet v3 addresses
+const JOC_TESTNET_ADDRESSES: ChainAddresses = {
+  v3CoreFactoryAddress: '0x5B7be42E224C3d800aa0d1a2422f8a46691d0Eb8',
+  multicallAddress: '0xa45D72c93C684b920Acd6d19C2711986145E7190',
+  quoterAddress: '0x821E3d24071b3305dbaccDA214828C173e01E9aB',
+  v3MigratorAddress: '0x34946C1187979BDD1ec687D495d6a28AE0aEC5Dc',
+  nonfungiblePositionManagerAddress: '0x66dd6657F93B2E52c785537DBDDe6Fc0be578F7d',
+  tickLensAddress: '0xc74a423E2007c892dEaE1d0be2E2994154Fe4225',
+  swapRouter02Address: '0x09814928595C957127C44f05B6AE7e27f032d288'
+}
+
+// JOC mainnet v3 addresses
+const JOC_MAINNET_ADDRESSES: ChainAddresses = {
+  v3CoreFactoryAddress: '0x20A49214692A43CF6223b119385af63a21BdF4F7',
+  multicallAddress: '0x074d996E6ecb7eE48A225E2F126e1A6917b7dA26',
+  quoterAddress: '0x0F1f1a4e5645851dfcb4609712cdEb7f7036a7Ee',
+  v3MigratorAddress: '0x6285b3cd9c739345917cb61B8F296c8969278102',
+  nonfungiblePositionManagerAddress: '0xdA97b2B4b99020AcB60b4077bBADE9Aa7bD4d73D',
+  tickLensAddress: '0x8C261313278Bf23F63fB7705C5607c3135083668',
+  swapRouter02Address: '0x90B84aE7A3e114027d12a7CD2B8292134b98a2F7'
+}
+
 export const CHAIN_TO_ADDRESSES_MAP: Record<SupportedChainsType, ChainAddresses> = {
   [ChainId.MAINNET]: MAINNET_ADDRESSES,
   [ChainId.OPTIMISM]: OPTIMISM_ADDRESSES,
@@ -160,7 +190,9 @@ export const CHAIN_TO_ADDRESSES_MAP: Record<SupportedChainsType, ChainAddresses>
   [ChainId.SEPOLIA]: SEPOLIA_ADDRESSES,
   [ChainId.AVALANCHE]: AVALANCHE_ADDRESSES,
   [ChainId.BASE]: BASE_ADDRESSES,
-  [ChainId.BASE_GOERLI]: BASE_GOERLI_ADDRESSES
+  [ChainId.BASE_GOERLI]: BASE_GOERLI_ADDRESSES,
+  [ChainId.JOC_TESTNET]: JOC_TESTNET_ADDRESSES,
+  [ChainId.JOC_MAINNET]: JOC_MAINNET_ADDRESSES
 }
 
 /* V3 Contract Addresses */
